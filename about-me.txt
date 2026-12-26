@@ -1,1 +1,2 @@
-მენეჯმენტის ბაკალავრიატი (KIU) და Front-End პროგრამირება (Skillwill)
+მენეჯმენტის ბაკალავრიატი (მესამე კურსი) (KIU)
+Front-End პროგრამირება (Skillwill) (html, css, JS, Git, GitHub)
